@@ -102,4 +102,31 @@ print("Length:", len(text))
 ## OUTPUT
 <img width="566" height="161" alt="image" src="https://github.com/user-attachments/assets/98ca74d2-8ac4-4bd4-a134-52f9fb5123b4" />
 
+## EX:10
+## Code:
+```
+def greet(name):
+    print("Hello", name)
 
+name = input("Enter your name: ")
+greet(name)
+```
+## Output:
+<img width="596" height="119" alt="image" src="https://github.com/user-attachments/assets/95932aa7-7547-4172-85a1-e076eecbfecf" />
+## EX:11 
+## CODE:
+
+```
+def add_numbers(a, b):
+    return a + b
+
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
+
+result = add_numbers(num1, num2)
+
+print("Sum is:", result)
+```
+
+## OUTPUT:
+<img width="594" height="145" alt="image" src="https://github.com/user-attachments/assets/1534d060-7edf-47c5-96e8-2aa78429816c" />
